@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy 18th Birthday!</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+h1{
+    color:purple;
+    font-size:3rem;
+    animation:glow 2s infinite alternate;
+}
+
+p{
+    color:white;
+    font-size:1.4rem;
+}
+
+@keyframes glow{
+    from{transform:scale(1);}
+    to{transform:scale(1.1);}
+}
+
+.heart{
+    position:absolute;
+    font-size:25px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Happy 18th Birthday my princess! 🎂</h1>
+
+<p>
+Thank you for being cutest sister. 💖<br>
+May your life be filled with happiness, success and endless memories!<br>
+I love you so much😚pls be always real as you are...<br>never think twice while sharing anything with me🤧 <br>stay always unfiltered in front of me🫶<br>
+I love that version of yours🤌<br>you made me believe that...<br>"sisters aren't always connected by blood;sometimes they are connected by choice,memories,laughts and countless emotions.thankyou for being my best sisterr.
+</p>
+
+<video width="700"controls autoplay>
+<source src="bdaypt.mp4"
+type="video/mp4">
+</video>
+
+<script>
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="💖";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*4+4)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
